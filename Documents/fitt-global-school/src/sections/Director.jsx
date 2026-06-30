@@ -2,6 +2,7 @@ import Container from "../components/ui/Container.jsx";
 import Eyebrow from "../components/ui/Eyebrow.jsx";
 import Reveal from "../components/ui/Reveal.jsx";
 import { directorImage } from "../data.js";
+import Button from "../components/ui/Button.jsx";
 
 export default function Director() {
   return (
@@ -43,6 +44,10 @@ export default function Director() {
             <div className="mt-4 font-bold text-ink">Ifeoma J. Adeniyi</div>
             <div className="text-[0.9rem] text-primary">
               Director, FITT Global School
+            </div>
+
+            <div className="mt-6">
+              <Button to="/team/ifeoma-adeniyi">Read more →</Button>
             </div>
           </Reveal>
         </div>

@@ -11,6 +11,7 @@ import LatestBlogs from "../sections/LatestBlogs.jsx";
 import GalleryPreview from "../sections/GalleryPreview.jsx";
 import ContactFaq from "../sections/ContactFaq.jsx";
 import DualCta from "../sections/DualCta.jsx";
+import WaveDivider from "../components/ui/WaveDivider.jsx";
 
 export default function Home() {
   return (
@@ -18,8 +19,11 @@ export default function Home() {
       <Hero />
       <Nurturing />
       <History />
+      {/* light-blue (History) -> peach (Features) */}
+      <WaveDivider from="#F5FAFD" to="#FBE2DB" />
       <Features />
-      <WhyUs />
+      {/* peach (Features) -> white (WhyUs) */}
+      <WaveDivider from="#FBE2DB" to="#ffffff" flip /> <WhyUs />
       <WhatWeStandFor />
       <Director />
       <Events />

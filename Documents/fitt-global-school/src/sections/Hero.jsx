@@ -3,6 +3,9 @@ import Button from '../components/ui/Button.jsx';
 import Carousel from '../components/ui/Carousel.jsx';
 import { heroSlides, heroAvatars } from '../data.js';
 
+const year = new Date().getFullYear();
+const nextYear = year + 1;
+
 export default function Hero() {
   return (
     <section
@@ -14,7 +17,7 @@ export default function Hero() {
         <div>
           <span className="mb-[22px] inline-flex items-center gap-2.5 rounded-full border border-line bg-white py-2 pl-2 pr-4 text-[0.85rem] font-semibold text-ink shadow-soft">
             <span className="rounded-full bg-primary px-3 py-1 text-[0.74rem] tracking-wide text-white">Now Enrolling</span>
-            2025 / 2026 Session
+            {year} / {nextYear} Session
           </span>
 
           <h1 className="mb-5 text-[clamp(2.4rem,5.2vw,3.9rem)] font-extrabold leading-[1.08] tracking-tight text-ink">
